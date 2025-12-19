@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Fleurty | Reservasi Interaktif</title>
+<link rel="stylesheet" href="style3.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<div class="container">
+  <header><i class="fas fa-spa"></i><h1>🌸 Fleurty Reservation</h1></header>
+  
+  <button id="btnForm" class="btn-main"><i class="fas fa-plus-circle"></i> Tambah Reservasi</button>
+  
+  <div class="notification"><i class="fas fa-check-circle"></i><span>Reservasi berhasil disimpan!</span></div>
+  
+  <form class="form-card">
+    <div class="input-group"><i class="fas fa-user"></i><input id="nama" placeholder="Nama Pelanggan"></div>
+    <div class="input-group"><i class="fas fa-spa"></i>
+      <select id="produk"><option>Rose Bouquet</option><option>Tulip Fresh</option><option>Daisy Box</option></select>
+    </div>
+    <div class="input-group"><i class="fas fa-hashtag"></i><input id="jumlah" type="number" placeholder="Jumlah"></div>
+    <div class="input-group"><i class="fas fa-calendar"></i><input id="tanggal" type="date"></div>
+    <button type="button" id="simpan" class="btn-save"><i class="fas fa-save"></i> Simpan Reservasi</button>
+  </form>
+  
+  <div class="table-wrapper">
+    <table>
+      <thead><tr><th>Nama</th><th>Produk</th><th>Jumlah</th><th>Tanggal</th><th>Aksi</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
